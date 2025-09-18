@@ -1,4 +1,6 @@
-Welcome to the DestreaFX wiki!
+### Welcome to the DestreaFX wiki!
+
+<img width="899" height="225" alt="Banner Image" src="https://github.com/user-attachments/assets/99a40c90-b5e4-4321-a15e-d3485ed7cdfc" />
 
 # What is DestreaFX?
 DestreaFX is a set shader effects for Final Fantasy XIV that can be used for gameplay, or for GPose. Both of these shaders are customizable, allowing you to have the freedom to mix and match the effects, and change the settings and intensity, to suit your own personal needs or wants. Using DestreaFX, you can enable things like color limitations, outlined edges, or force the game to show as a custom 8 color palette, allowing you to re-create that "crunchy" retro game feeling, go for more of comic book style, or just use them as extra "flair" for taking screenshots in GPose. Included is a preset that comes pre-loaded with a personal favorite color palette, settings configuration, that really brings out the best of what the shaders can do, but feel free to toy with the settings however you like!
