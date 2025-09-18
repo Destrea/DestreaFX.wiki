@@ -10,7 +10,7 @@ While this "set" may only currently be a pair, I do have some ideas that I'd lik
 If you like these shaders, be sure to follow me on [Bluesky](https://bsky.app/profile/destrea.dev) for updates, and developments.
 
 # Installation
-For installation and configuration instructions, refer to [installation and configuration]().
+For installation and configuration instructions, refer to [installation and configuration](https://github.com/Destrea/DestreaFX/wiki/Installation-and-Configuration).
 
 # Frequently asked questions
 ### Will ReShade get me banned from Final Fantasy XIV?
